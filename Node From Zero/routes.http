@@ -1,0 +1,30 @@
+POST http://localhost:8080/users
+Content-Type: application/json
+
+{
+    "name": "Japones Viado ",
+    "email": "japones.doe@example.com",
+    "phone": "11999999999"
+}
+
+###
+
+GET  http://localhost:8080/users
+
+###
+
+GET  http://localhost:8080/users/e3a9baab-aec6-4b75-aefa-be325a8b9c62
+###
+
+PUT http://localhost:8080/users/e3a9baab-aec6-4b75-aefa-be325a8b9c62
+Content-Type: application/json
+
+{
+    "name": "Gabriel Lorders",
+    "email": "jonas.doe@example.com",
+    "phone": "1499860544"
+}
+
+###
+
+DELETE http://localhost:8080/users/e3a9baab-aec6-4b75-aefa-be325a8b9c62

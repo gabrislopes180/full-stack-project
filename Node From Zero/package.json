@@ -1,0 +1,20 @@
+{
+  "name": "node-from-zero",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file=.env server.js",
+    "start": "node server.js",
+    "create:table": "node --env-file=.env create-table.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fastify/cors": "^11.2.0",
+    "fastify": "^5.7.4",
+    "postgres": "^3.4.8"
+  }
+}
